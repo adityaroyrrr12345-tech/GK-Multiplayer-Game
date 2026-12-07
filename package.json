@@ -1,0 +1,17 @@
+
+{
+  "name": "gk-quiz-battle",
+  "version": "2.0.0",
+  "description": "Real-time multiplayer GK quiz game",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "import": "node scripts/importQuestions.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "express": "^5.0.0",
+    "socket.io": "^4.8.0"
+  }
+}
