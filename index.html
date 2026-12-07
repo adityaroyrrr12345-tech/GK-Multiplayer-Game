@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GK Quiz Battle</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="main-header">
+            <div class="logo">🏆</div>
+            <h1>GK QUIZ BATTLE</h1>
+            <p>Challenge your friends. Test your knowledge.</p>
+        </header>
+
+        <!-- JOIN SCREEN -->
+        <section id="joinScreen" class="panel">
+
+            <h2>⚔️ Enter the Battle</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your player name"
+                maxlength="20"
+                autocomplete="off"
+            >
+
+            <button id="createBtn" class="primary-btn">
+                CREATE ROOM
+            </button>
+
+            <div class="separator">
+                <span>OR JOIN YOUR FRIEND</span>
+            </div>
+
+            <input
+                type="text"
+                id="room"
+                placeholder="Enter 6-digit room code"
+                maxlength="6"
+                autocomplete="off"
+            >
+
+            <button id="joinBtn" class="secondary-btn">
+                JOIN ROOM
+            </button>
+
+        </section>
+
+        <!-- WAITING LOBBY -->
+        <section id="lobbyScreen" class="panel" hidden>
+
+            <h2>Waiting Lobby</h2>
+
+            <p class="muted">Share this room code with your friend</p>
+
+            <div id="roomCode" class="room-code">
+                ------
+            </div>
+
+            <button id="copyBtn" class="secondary-btn">
+                COPY ROOM CODE
+            </button>
+
+            <h3 class="player-heading">Players in Room</h3>
+
+            <ul id="playerList" class="player-list"></ul>
+
+            <p id="lobbyStatus" class="highlight">
+                Waiting for another player...
+            </p>
+
+        </section>
+
+        <!-- QUIZ SCREEN -->
+        <section id="gameScreen" class="panel" hidden>
+
+            <div class="game-header">
+                <div>
+                    <p class="muted">GK BATTLE</p>
+                    <h3 id="questionNumber">QUESTION 1 / 10</h3>
+                </div>
+
+                <div id="timer" class="timer">15</div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <h2 id="questionText" class="question-text">
+                Your question appears here
+            </h2>
+
+            <div id="options" class="options-grid"></div>
+
+            <p id="gameStatus" class="highlight">
+                Choose your answer!
+            </p>
+
+            <div class="score-panel">
+
+                <h3>🏆 LIVE SCORE</h3>
+
+                <div id="scores"></div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL RESULT -->
+        <section id="resultScreen" class="panel" hidden>
+
+            <div class="trophy">🏆</div>
+
+            <h1>GAME OVER</h1>
+
+            <h2 id="winnerText" class="winner-text">
+                Winner
+            </h2>
+
+            <h3>FINAL SCORE</h3>
+
+            <div id="finalScores"></div>
+
+            <button id="playAgainBtn" class="primary-btn">
+                PLAY AGAIN
+            </button>
+
+        </section>
+
+        <footer>
+            <p id="status">Connecting to server...</p>
+            <small>GK QUIZ BATTLE • MULTIPLAYER GAME</small>
+        </footer>
+
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/game.js"></script>
+
+</body>
+</html>

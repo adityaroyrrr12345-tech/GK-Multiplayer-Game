@@ -1,0 +1,102 @@
+
+[
+  {
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "B",
+    "explanation": "Mars appears reddish because of iron oxide on its surface.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "B",
+    "explanation": "Plants absorb carbon dioxide to make food.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who was the first Mughal emperor of India?",
+    "options": ["Akbar", "Humayun", "Babur", "Shah Jahan"],
+    "answer": "C",
+    "explanation": "Babur founded the Mughal Empire in 1526.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the largest ocean in the world?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "answer": "D",
+    "explanation": "The Pacific Ocean is the largest ocean.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does WWW stand for?",
+    "options": ["World Wide Web", "World Web Window", "Wide World Wire", "Web World Wide"],
+    "answer": "A",
+    "explanation": "WWW stands for World Wide Web.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "question": "How many players from one team are on the field in cricket?",
+    "options": ["9", "10", "11", "12"],
+    "answer": "C",
+    "explanation": "A cricket team has eleven players.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Indian GK",
+    "difficulty": "Easy",
+    "question": "What is the national animal of India?",
+    "options": ["Lion", "Bengal Tiger", "Elephant", "Leopard"],
+    "answer": "B",
+    "explanation": "The Bengal tiger is India's national animal.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Current Affairs",
+    "difficulty": "Medium",
+    "question": "Which organisation publishes the World Economic Outlook?",
+    "options": ["World Bank", "IMF", "WHO", "UNESCO"],
+    "answer": "B",
+    "explanation": "The International Monetary Fund publishes the World Economic Outlook.",
+    "source": "IMF publication"
+  },
+  {
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing Unit"],
+    "answer": "A",
+    "explanation": "CPU stands for Central Processing Unit.",
+    "source": "GK Quiz Bank"
+  },
+  {
+    "category": "Cybersecurity",
+    "difficulty": "Easy",
+    "question": "What does phishing attempt to steal?",
+    "options": ["Computer screens", "Personal information", "Electricity", "Printer ink"],
+    "answer": "B",
+    "explanation": "Phishing tricks people into revealing sensitive information.",
+    "source": "Cybersecurity fundamentals"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the square root of 144?",
+    "options": ["10", "11", "12", "14"],
+    "answer": "C",
+    "explanation": "12 multiplied by 12 equals 144.",
+    "source": "GK Quiz Bank"
+  }
+]
